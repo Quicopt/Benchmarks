@@ -16,9 +16,9 @@
       "value": 11624.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 6.0621133,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
+    "wall_time_s": 0.2630460262298584,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
     "pct_of_best": 100.0
   },
   {
@@ -38,9 +38,9 @@
       "value": 11620.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 0.3762549,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
+    "wall_time_s": 0.23359298706054688,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
     "pct_of_best": 100.0
   },
   {
@@ -60,9 +60,9 @@
       "value": 11622.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 0.37380934,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
+    "wall_time_s": 0.31108903884887695,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
     "pct_of_best": 100.0
   },
   {
@@ -79,13 +79,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 11646.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.37721157,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.23798799514770508,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -101,13 +101,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 11631.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.43199024,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.23586702346801758,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -123,13 +123,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 2178.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.37044573,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.2328038215637207,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -145,13 +145,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 2006.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.3710045,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.2834970951080322,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -167,13 +167,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 2005.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.36777723,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.23290014266967773,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -189,13 +189,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 2054.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.36799905,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.28896379470825195,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -211,13 +211,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 2000.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.38749912,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.23101305961608887,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -236,14 +236,10 @@
       "value": 564.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 0.37,
+    "wall_time_s": 0.10366487503051758,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 0.17,
-      "postsolve_s": 0.2
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -262,14 +258,10 @@
       "value": 556.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 0.39,
+    "wall_time_s": 0.16177701950073242,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 0.19,
-      "postsolve_s": 0.2
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -288,14 +280,10 @@
       "value": 582.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 0.43,
+    "wall_time_s": 0.1645808219909668,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 0.17,
-      "postsolve_s": 0.26
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -307,17 +295,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3059,
+      "value": 3061,
       "sense": "max"
     },
     "reference": {
       "value": 3064.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 0.19428147,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.83681462140993
+    "wall_time_s": 0.2914268970489502,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.90208877284596
   },
   {
     "problem_type": "gset",
@@ -329,17 +317,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3048,
+      "value": 3050,
       "sense": "max"
     },
     "reference": {
       "value": 3050.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 0.18314122,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.93442622950819
+    "wall_time_s": 0.27164196968078613,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -351,17 +339,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3047,
+      "value": 3048,
       "sense": "max"
     },
     "reference": {
       "value": 3052.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 0.18272653,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.83617300131061
+    "wall_time_s": 0.3712289333343506,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.8689384010485
   },
   {
     "problem_type": "gset",
@@ -377,13 +365,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 3047.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.1842214,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.29382991790771484,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.80308500164095
   },
   {
     "problem_type": "gset",
@@ -399,13 +387,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 992.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.18492688,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.15766406059265137,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -421,13 +409,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 906.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.18331018,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.15509510040283203,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -443,13 +431,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 941.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.18285571,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.15111684799194336,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -461,17 +449,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 930,
+      "value": 931,
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 931.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.18303923,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.2257978916168213,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -483,17 +471,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 13359,
+      "value": 13358,
       "sense": "max"
     },
     "reference": {
       "value": 13359.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 0.59336686,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 100.0
+    "wall_time_s": 1.061889886856079,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.99251440976121
   },
   {
     "problem_type": "gset",
@@ -505,17 +493,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 13344,
+      "value": 13341,
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 13344.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.58640915,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.815762996673584,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.97751798561151
   },
   {
     "problem_type": "gset",
@@ -527,17 +515,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 13334,
+      "value": 13336,
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 13337.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.59207135,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.6880578994750977,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.99250206193297
   },
   {
     "problem_type": "gset",
@@ -549,17 +537,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 13339,
+      "value": 13338,
       "sense": "max"
     },
     "reference": {
       "value": 13340.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.59098595,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.99250374812594
+    "wall_time_s": 0.9776468276977539,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.98500749625187
   },
   {
     "problem_type": "gset",
@@ -571,17 +559,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 13326,
+      "value": 13328,
       "sense": "max"
     },
     "reference": {
       "value": 13328.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.5883806,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.98499399759903
+    "wall_time_s": 0.4794769287109375,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -600,9 +588,9 @@
       "value": 3341.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.58188146,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
+    "wall_time_s": 0.42763185501098633,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
     "pct_of_best": 100.0
   },
   {
@@ -615,17 +603,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3298,
+      "value": 3297,
       "sense": "max"
     },
     "reference": {
       "value": 3298.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.5828962,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 100.0
+    "wall_time_s": 0.8711550235748291,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.96967859308671
   },
   {
     "problem_type": "gset",
@@ -637,17 +625,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3404,
+      "value": 3405,
       "sense": "max"
     },
     "reference": {
       "value": 3405.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.5947056,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.97063142437592
+    "wall_time_s": 0.870305061340332,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -666,9 +654,9 @@
       "value": 3413.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.59250426,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
+    "wall_time_s": 0.6961100101470947,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
     "pct_of_best": 99.97070026369762
   },
   {
@@ -681,17 +669,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3308,
+      "value": 3307,
       "sense": "max"
     },
     "reference": {
-      "value": 3309.0,
-      "source": "Benlic & Hao 2013 (BLS results page)"
+      "value": 3310.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns); supersedes BLS 3309"
     },
-    "wall_time_s": 0.58506155,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.96977938954367
+    "wall_time_s": 1.3436381816864014,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.90936555891238
   },
   {
     "problem_type": "gset",
@@ -710,14 +698,10 @@
       "value": 1410.0,
       "source": "SBM-era tabulation (Toshiba SBM via 0816keisuke/max-cut-problem-benchmark)"
     },
-    "wall_time_s": 0.83,
+    "wall_time_s": 0.2665560245513916,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 0.24,
-      "postsolve_s": 0.59
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -736,14 +720,10 @@
       "value": 1382.0,
       "source": "SBM-era tabulation (Toshiba SBM via 0816keisuke/max-cut-problem-benchmark)"
     },
-    "wall_time_s": 0.93,
+    "wall_time_s": 0.27498888969421387,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 0.25,
-      "postsolve_s": 0.68
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -762,14 +742,10 @@
       "value": 1384.0,
       "source": "SBM-era tabulation (Toshiba SBM via 0816keisuke/max-cut-problem-benchmark)"
     },
-    "wall_time_s": 1.01,
+    "wall_time_s": 0.30988097190856934,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 0.29,
-      "postsolve_s": 0.72
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -781,17 +757,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 7661,
+      "value": 7666,
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 7687.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.4155215,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.652061939239502,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.72681149993495
   },
   {
     "problem_type": "gset",
@@ -803,17 +779,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 7655,
+      "value": 7657,
       "sense": "max"
     },
     "reference": {
-      "value": 7678.0,
-      "source": "Benlic & Hao 2013 (BLS results page)"
+      "value": 7680.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns); supersedes BLS 7678"
     },
-    "wall_time_s": 0.4237288,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.700442823652
+    "wall_time_s": 0.6753520965576172,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.70052083333333
   },
   {
     "problem_type": "gset",
@@ -825,17 +801,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 7663,
+      "value": 7669,
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 7691.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.4307303,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.6626560688018799,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.71395137173319
   },
   {
     "problem_type": "gset",
@@ -847,17 +823,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 7662,
+      "value": 7663,
       "sense": "max"
     },
     "reference": {
-      "value": 7687.0,
-      "source": "Benlic & Hao 2013 (BLS results page)"
+      "value": 7688.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns); supersedes BLS 7687"
     },
-    "wall_time_s": 0.4198918,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.67477559516067
+    "wall_time_s": 0.6898329257965088,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.6748178980229
   },
   {
     "problem_type": "gset",
@@ -869,21 +845,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 2396,
+      "value": 2399,
       "sense": "max"
     },
     "reference": {
       "value": 2408.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 1.93,
+    "wall_time_s": 0.5653660297393799,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 99.5016611295681,
-    "wall_time_components": {
-      "solve_s": 0.44,
-      "postsolve_s": 1.49
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.62624584717608
   },
   {
     "problem_type": "gset",
@@ -895,21 +867,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 2386,
+      "value": 2395,
       "sense": "max"
     },
     "reference": {
       "value": 2400.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 1.81,
+    "wall_time_s": 0.6760709285736084,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 99.41666666666667,
-    "wall_time_components": {
-      "solve_s": 0.42,
-      "postsolve_s": 1.39
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.79166666666667
   },
   {
     "problem_type": "gset",
@@ -921,21 +889,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 2394,
+      "value": 2403,
       "sense": "max"
     },
     "reference": {
       "value": 2405.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 1.93,
+    "wall_time_s": 0.7309250831604004,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 99.54261954261955,
-    "wall_time_components": {
-      "solve_s": 0.45,
-      "postsolve_s": 1.48
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.91683991683992
   },
   {
     "problem_type": "gset",
@@ -947,21 +911,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 2469,
+      "value": 2473,
       "sense": "max"
     },
     "reference": {
       "value": 2481.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 2.23,
+    "wall_time_s": 0.5234858989715576,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 99.51632406287787,
-    "wall_time_components": {
-      "solve_s": 0.76,
-      "postsolve_s": 1.47
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.67754937525191
   },
   {
     "problem_type": "gset",
@@ -980,9 +940,9 @@
       "value": 6660.0,
       "source": "standard tabulation (Benlic & Hao 2013)"
     },
-    "wall_time_s": 0.28310898,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
+    "wall_time_s": 0.20270109176635742,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
     "pct_of_best": 100.0
   },
   {
@@ -999,13 +959,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 6650.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.2872425,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.1969590187072754,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -1021,13 +981,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 6654.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.2894432,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.19710302352905273,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -1043,13 +1003,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": null,
-      "source": null
+      "value": 6649.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns)"
     },
-    "wall_time_s": 0.30708557,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": null
+    "wall_time_s": 0.20531702041625977,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -1061,17 +1021,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 6656,
+      "value": 6657,
       "sense": "max"
     },
     "reference": {
       "value": 6657.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.2827241,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.9849782184167
+    "wall_time_s": 0.3860509395599365,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -1090,9 +1050,9 @@
       "value": 6000.0,
       "source": "known optimum (bipartite torus: cut = |E|; Helmberg & Rendl 2000)"
     },
-    "wall_time_s": 0.35796234,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
+    "wall_time_s": 0.23102998733520508,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
     "pct_of_best": 100.0
   },
   {
@@ -1112,9 +1072,9 @@
       "value": 6000.0,
       "source": "known optimum (bipartite torus: cut = |E|; Helmberg & Rendl 2000)"
     },
-    "wall_time_s": 0.35753077,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
+    "wall_time_s": 0.26503705978393555,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
     "pct_of_best": 100.0
   },
   {
@@ -1134,9 +1094,9 @@
       "value": 5880.0,
       "source": "SBM-era tabulation (Toshiba SBM via 0816keisuke/max-cut-problem-benchmark)"
     },
-    "wall_time_s": 0.37199876,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
+    "wall_time_s": 0.31237101554870605,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
     "pct_of_best": 100.0
   },
   {
@@ -1149,17 +1109,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3844,
+      "value": 3845,
       "sense": "max"
     },
     "reference": {
       "value": 3848.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.21498212,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.8960498960499
+    "wall_time_s": 0.33844494819641113,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.92203742203742
   },
   {
     "problem_type": "gset",
@@ -1171,17 +1131,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3843,
+      "value": 3845,
       "sense": "max"
     },
     "reference": {
       "value": 3851.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.5655611,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.79226175019475
+    "wall_time_s": 0.35698485374450684,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.84419631264606
   },
   {
     "problem_type": "gset",
@@ -1193,17 +1153,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3845,
+      "value": 3844,
       "sense": "max"
     },
     "reference": {
       "value": 3850.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.21575385,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.87012987012987
+    "wall_time_s": 0.33897995948791504,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.84415584415585
   },
   {
     "problem_type": "gset",
@@ -1215,17 +1175,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3846,
+      "value": 3847,
       "sense": "max"
     },
     "reference": {
       "value": 3852.0,
       "source": "Benlic & Hao 2013 (BLS results page)"
     },
-    "wall_time_s": 0.21525645,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.84423676012462
+    "wall_time_s": 0.3497920036315918,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.87019730010384
   },
   {
     "problem_type": "gset",
@@ -1237,17 +1197,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 10274,
+      "value": 10282,
       "sense": "max"
     },
     "reference": {
-      "value": 10294.0,
-      "source": "Benlic & Hao 2013 (BLS results page)"
+      "value": 10299.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns); supersedes BLS 10294"
     },
-    "wall_time_s": 0.8594658,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.80571206528074
+    "wall_time_s": 1.3597688674926758,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.83493543062433
   },
   {
     "problem_type": "gset",
@@ -1259,21 +1219,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3993,
+      "value": 4002,
       "sense": "max"
     },
     "reference": {
-      "value": 4012.0,
-      "source": "Benlic & Hao 2013 (BLS results page)"
+      "value": 4017.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns); supersedes BLS 4012"
     },
-    "wall_time_s": 3.5,
+    "wall_time_s": 1.2625820636749268,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 99.52642073778664,
-    "wall_time_components": {
-      "solve_s": 0.85,
-      "postsolve_s": 2.65
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.62658700522778
   },
   {
     "problem_type": "gset",
@@ -1285,21 +1241,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 3494,
+      "value": 3492,
       "sense": "max"
     },
     "reference": {
       "value": 3494.0,
       "source": "SBM-era tabulation (via 0816keisuke/max-cut-problem-benchmark); supersedes BLS 3492"
     },
-    "wall_time_s": 3.78,
+    "wall_time_s": 1.0209519863128662,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 0.67,
-      "postsolve_s": 3.11
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.94275901545507
   },
   {
     "problem_type": "gset",
@@ -1311,17 +1263,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 19205,
+      "value": 19216,
       "sense": "max"
     },
     "reference": {
-      "value": 19263.0,
-      "source": "Benlic & Hao 2013 (BLS results page)"
+      "value": 19293.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns); supersedes BLS 19263"
     },
-    "wall_time_s": 1.0933013,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.69890463583035
+    "wall_time_s": 1.59592604637146,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.60089151505727
   },
   {
     "problem_type": "gset",
@@ -1333,21 +1285,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 6025,
+      "value": 6048,
       "sense": "max"
     },
     "reference": {
-      "value": 6078.0,
-      "source": "Benlic & Hao 2013 (BLS results page)"
+      "value": 6087.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns); supersedes BLS 6078"
     },
-    "wall_time_s": 3.85,
+    "wall_time_s": 1.5539450645446777,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 99.12800263244489,
-    "wall_time_components": {
-      "solve_s": 1.13,
-      "postsolve_s": 2.72
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.35929029078363
   },
   {
     "problem_type": "gset",
@@ -1359,17 +1307,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 14153,
+      "value": 14166,
       "sense": "max"
     },
     "reference": {
-      "value": 14176.0,
-      "source": "Benlic & Hao 2013 (BLS results page)"
+      "value": 14190.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns); supersedes BLS 14176"
     },
-    "wall_time_s": 1.1862832,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.8377539503386
+    "wall_time_s": 1.67964506149292,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.83086680761099
   },
   {
     "problem_type": "gset",
@@ -1381,21 +1329,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 5758,
+      "value": 5769,
       "sense": "max"
     },
     "reference": {
-      "value": 5789.0,
-      "source": "Benlic & Hao 2013 (BLS results page)"
+      "value": 5798.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns); supersedes BLS 5789"
     },
-    "wall_time_s": 5.4,
+    "wall_time_s": 1.643899917602539,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 99.46450164104336,
-    "wall_time_components": {
-      "solve_s": 1.5,
-      "postsolve_s": 3.9
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.49982752673336
   },
   {
     "problem_type": "gset",
@@ -1411,17 +1355,13 @@
       "sense": "max"
     },
     "reference": {
-      "value": 4870.0,
-      "source": "SBM-era tabulation (via 0816keisuke/max-cut-problem-benchmark); supersedes BLS 4868"
+      "value": 4872.0,
+      "source": "proven optimum (Glass & Feder arXiv 2606.28478: cut equals their upper bound); supersedes SBM-era 4870"
     },
-    "wall_time_s": 5.43,
+    "wall_time_s": 1.55582594871521,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 0.94,
-      "postsolve_s": 4.49
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.95894909688013
   },
   {
     "problem_type": "gset",
@@ -1433,17 +1373,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 26922,
+      "value": 26939,
       "sense": "max"
     },
     "reference": {
       "value": 27047.0,
       "source": "arXiv 2510.21105 (2025); supersedes BLS 26997"
     },
-    "wall_time_s": 1.6250743,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.53784153510556
+    "wall_time_s": 2.0800728797912598,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.6006950863312
   },
   {
     "problem_type": "gset",
@@ -1455,21 +1395,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 8641,
+      "value": 8699,
       "sense": "max"
     },
     "reference": {
-      "value": 8735.0,
-      "source": "Benlic & Hao 2013 (BLS results page)"
+      "value": 8751.0,
+      "source": "Ma & Hao 2017 (arXiv 1510.09156 Table 5: best of its columns); supersedes BLS 8735"
     },
-    "wall_time_s": 5.13,
+    "wall_time_s": 2.1749978065490723,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 98.92386949055523,
-    "wall_time_components": {
-      "solve_s": 1.57,
-      "postsolve_s": 3.56
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.40578219632042
   },
   {
     "problem_type": "gset",
@@ -1488,14 +1424,10 @@
       "value": 5562.0,
       "source": "SBM-era tabulation (via 0816keisuke/max-cut-problem-benchmark); supersedes BLS 5558"
     },
-    "wall_time_s": 5.8,
+    "wall_time_s": 1.3702709674835205,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 1.05,
-      "postsolve_s": 4.75
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -1514,14 +1446,10 @@
       "value": 6364.0,
       "source": "SBM-era tabulation (via 0816keisuke/max-cut-problem-benchmark); supersedes BLS 6360"
     },
-    "wall_time_s": 10.76,
+    "wall_time_s": 1.481809139251709,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 1.18,
-      "postsolve_s": 9.58
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -1540,14 +1468,10 @@
       "value": 6950.0,
       "source": "SBM-era tabulation (via 0816keisuke/max-cut-problem-benchmark); supersedes BLS 6940"
     },
-    "wall_time_s": 15.22,
+    "wall_time_s": 1.7450499534606934,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 1.29,
-      "postsolve_s": 13.93
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -1559,17 +1483,17 @@
     },
     "objective": {
       "name": "cut",
-      "value": 9515,
+      "value": 9558,
       "sense": "max"
     },
     "reference": {
       "value": 9595.0,
       "source": "MCPG (arXiv 2307.00783); supersedes BLS 9541"
     },
-    "wall_time_s": 1.330776,
-    "hardware": "NVIDIA A100 80GB",
-    "solver": "Quicopt v0.2",
-    "pct_of_best": 99.16623241271496
+    "wall_time_s": 2.3387351036071777,
+    "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.61438249088067
   },
   {
     "problem_type": "gset",
@@ -1588,14 +1512,10 @@
       "value": 7008.0,
       "source": "Cosm (arXiv 2505.18508); supersedes SBM-era 7006"
     },
-    "wall_time_s": 17.84,
+    "wall_time_s": 1.808807134628296,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 1.31,
-      "postsolve_s": 16.53
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "gset",
@@ -1614,14 +1534,10 @@
       "value": 9940.0,
       "source": "Cosm (arXiv 2505.18508); supersedes BLS 9926"
     },
-    "wall_time_s": 27.15,
+    "wall_time_s": 2.8070859909057617,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 99.97987927565393,
-    "wall_time_components": {
-      "solve_s": 1.79,
-      "postsolve_s": 25.36
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 99.97987927565393
   },
   {
     "problem_type": "gset",
@@ -1640,14 +1556,10 @@
       "value": 14060.0,
       "source": "Cosm (arXiv 2505.18508); supersedes BLS 14030"
     },
-    "wall_time_s": 31.64,
+    "wall_time_s": 3.735416889190674,
     "hardware": "NVIDIA A100 80GB + AMD EPYC (CPU)",
-    "solver": "Quicopt v0.2 + post-solve",
-    "pct_of_best": 100.0,
-    "wall_time_components": {
-      "solve_s": 2.51,
-      "postsolve_s": 29.13
-    }
+    "solver": "Quicopt v0.3",
+    "pct_of_best": 100.0
   },
   {
     "problem_type": "labs",
